@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Algebra Quiz — Monomials &amp; Exponential Growth and Decay | Pro Minds</title>
+<meta name="description" content="Algebra 1 practice quiz for enrolled Pro Minds students: monomials, like terms, exponential growth and decay. 13 questions, instant feedback, untimed. Log in to start.">
+<style>
+body { font-family: "Nunito Sans", system-ui, sans-serif; color: #1c2b33; margin: 0; background: #fff; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 18px 40px; }
+.brand { color: #b8860b; font-weight: 800; letter-spacing: 2px; font-size: 11px; }
+h1 { color: #073c59; font-size: 26px; margin: 4px 0; }
+.sub { color: #55606a; }
+a { color: #073c59; }
+.progress { position: sticky; top: 0; background: #073c59; color: #fff; padding: 10px 14px; border-radius: 10px; font-weight: 700; }
+.bar { height: 8px; background: #ffffff33; border-radius: 99px; margin-top: 6px; overflow: hidden; }
+.bar div { height: 100%; background: #f5b800; width: 0%; transition: width .3s; }
+.box { border: 2px solid #073c59; border-radius: 10px; padding: 12px 14px; margin: 16px 0; }
+.box b { color: #073c59; }
+.card { border: 1px solid #d7dee3; border-radius: 12px; padding: 16px; margin: 16px 0; }
+.card h2 { font-size: 17px; margin: 0 0 10px; color: #073c59; }
+button.choice { display: block; width: 100%; text-align: left; font-size: 16px; padding: 11px 14px; margin: 7px 0; border: 2px solid #073c59; border-radius: 10px; background: #fff; color: #1c2b33; cursor: pointer; }
+button.choice:hover:not(:disabled) { background: #eef4f7; }
+button.choice:disabled { cursor: default; opacity: 1; }
+button.choice.correct { background: #d7f0d7; border-color: #2e7d32; font-weight: 700; }
+button.choice.wrong { background: #fde3e3; border-color: #b3261e; }
+label.check { display: block; font-size: 16px; padding: 11px 14px; margin: 7px 0; border: 2px solid #073c59; border-radius: 10px; background: #fff; cursor: pointer; }
+label.check input { margin-right: 10px; transform: scale(1.2); }
+label.check.picked { background: #eef4f7; }
+label.check.correct { background: #d7f0d7; border-color: #2e7d32; font-weight: 700; }
+label.check.wrong { background: #fde3e3; border-color: #b3261e; }
+input.answer { width: 100%; box-sizing: border-box; font-size: 16px; padding: 11px 14px; border: 2px solid #073c59; border-radius: 10px; font-family: inherit; }
+input.answer:disabled { background: #f2f5f6; }
+.feedback { display: none; margin-top: 10px; padding: 10px 12px; border-radius: 8px; background: #eef4f7; }
+.feedback.show { display: block; }
+.feedback.good { background: #d7f0d7; }
+.feedback.bad { background: #fde3e3; }
+.scorecard { display: none; border: 2px solid #073c59; border-radius: 12px; padding: 18px; text-align: center; margin: 20px 0; }
+.scorecard.show { display: block; }
+.scorecard .big { font-size: 34px; font-weight: 800; color: #073c59; }
+.btn { display: inline-block; background: #073c59; color: #fff !important; font-weight: 700; text-decoration: none; padding: 11px 20px; border-radius: 999px; border: none; font-size: 16px; cursor: pointer; }
+.btn-outline { display: inline-block; background: transparent; color: #073c59; font-weight: 700; text-decoration: none; padding: 9px 18px; border: 2px solid #073c59; border-radius: 999px; margin-left: 8px; }
+.btn-small { display: inline-block; background: #073c59; color: #fff; font-weight: 700; border: none; padding: 9px 18px; border-radius: 999px; font-size: 15px; cursor: pointer; margin-top: 8px; }
+.login-card { border: 2px solid #073c59; border-radius: 12px; padding: 22px; margin: 20px 0; }
+.login-card h2 { margin: 0 0 8px; color: #073c59; font-size: 20px; }
+.login-card p { color: #55606a; margin: 0 0 14px; }
+.login-card label { display: block; margin: 12px 0 6px; font-weight: 700; color: #073c59; }
+.login-card input { width: 100%; box-sizing: border-box; padding: 12px 14px; font-size: 16px; font-family: inherit; border: 1.5px solid #073c59; border-radius: 10px; }
+.login-error { display: none; margin-top: 14px; padding: 10px 12px; background: #fde3e3; color: #8b1e1e; border-left: 4px solid #b3261e; border-radius: 0 8px 8px 0; font-weight: 600; }
+.logout { background: none; border: 0; color: #073c59; font-weight: 700; cursor: pointer; text-decoration: underline; padding: 0; font-size: 15px; }
+</style></head><body><div class="wrap">
+<div class="brand">PRO MINDS</div>
+<p><a href="/algebra/">&larr; Back to Algebra</a></p>
+<h1>Algebra Quiz — Monomials &amp; Exponential Growth and Decay</h1>
+<p class="sub">13 questions for enrolled Algebra students. Tap an answer and you will see right away if it is correct, and why. Untimed, no score is saved.</p>
+
+<div class="login-card" id="login-card">
+  <h2>Student log in</h2>
+  <p>For enrolled Algebra students. Use the email and password your tutor gave you.</p>
+  <form id="login-form" autocomplete="on">
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" required autocomplete="username" placeholder="you@example.com" />
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" required autocomplete="current-password" placeholder="Your password" />
+    <div class="login-error" id="login-error">That email or password didn&rsquo;t match. Check it and try again — or ask your tutor for the login.</div>
+    <button class="btn" type="submit" style="margin-top:16px;width:100%;">Log in &amp; start the quiz &rarr;</button>
+  </form>
+</div>
+
+<div id="quiz-wrap" hidden>
+  <p style="text-align:right;margin:0;"><span id="welcome" style="font-weight:700;color:#073c59;"></span> &nbsp;<button class="logout" id="logout" type="button">Log out</button></p>
+  <div class="progress" id="progress">0 of 13 answered · 0 correct<div class="bar"><div id="barfill"></div></div></div>
+  <div class="box"><b>Remember:</b> A monomial is one term — a number times variables with whole-number exponents. Exponential growth or decay: y = a(1 &plusmn; r)<sup>t</sup>, and for y = a&middot;b<sup>x</sup> + k the horizontal asymptote is y = k.</div>
+  <div id="questions"></div>
+  <div class="scorecard" id="scorecard"><div class="big" id="scoretext"></div><p id="scoremsg"></p><p>Stuck on any of these? That is exactly what the free consultation is for — we will talk through where your child stands and what would help.</p><p><a class="btn" href="tel:+13129563846">Text FALL to 312-956-3846</a></p><p><button class="btn" onclick="resetPractice()">Try again</button><a class="btn-outline" href="/algebra/#worksheets">Back to worksheets</a></p></div>
+</div>
+</div>
+<script>
+// Registered Algebra students (enrolled). Temporary passwords — replace with
+// the real login system when it is built; this page is a simple gate for now.
+var STUDENTS = [
+  { email: "abc@gmail.com", password: "1234", name: "Rohan" }
+];
+var KEY = "pm-alg-logged-in";
+
+var QUESTIONS = [
+{ type: "mcq", q: "1. Which of the following expressions qualifies as a single monomial?",
+  choices: ["4/x", "4x<sup>3</sup>y<sup>2</sup>", "4x<sup>3</sup> + y<sup>2</sup>", "4x<sup>3</sup> &minus; 2y + 1"], answer: 1,
+  fb: "A monomial is one term: a number times variables with whole-number exponents. 4/x has a variable in the denominator, and the last two choices have more than one term." },
+{ type: "mcq", q: "2. Simplify the monomial expression: &minus;15m<sup>2</sup>n<sup>4</sup> &minus; (&minus;18m<sup>2</sup>n<sup>4</sup>) + 3m<sup>2</sup>n<sup>4</sup>.",
+  choices: ["6m<sup>4</sup>n<sup>8</sup>", "&minus;30m<sup>2</sup>n<sup>4</sup>", "6m<sup>2</sup>n<sup>4</sup>", "0"], answer: 2,
+  fb: "These are like terms, so add the coefficients and keep the variables: &minus;15 + 18 + 3 = 6, and the exponents stay m<sup>2</sup>n<sup>4</sup>." },
+{ type: "multi", q: "3. Select all algebraic pairs that represent like terms that can be combined into a single monomial.",
+  choices: ["7ab and 4ac", "9a<sup>2</sup>b and 5ab<sup>2</sup>", "&minus;12r<sup>2</sup>s<sup>2</sup>t and 4r<sup>2</sup>s<sup>2</sup>t", "7ab<sup>2</sup> and &minus;3ab<sup>2</sup>"], answer: [2, 3],
+  fb: "Like terms have exactly the same variables with the same exponents. 7ab and 4ac differ (b vs c); 9a<sup>2</sup>b and 5ab<sup>2</sup> differ (a<sup>2</sup>b vs ab<sup>2</sup>)." },
+{ type: "mcq", q: "4. Subtract &minus;14k from &minus;9k. Which expression correctly represents and simplifies this operation?",
+  choices: ["&minus;9k &minus; (&minus;14k) = 5k", "&minus;14k &minus; (&minus;9k) = &minus;5k", "&minus;9k &minus; 14k = &minus;23k", "&minus;14k + (&minus;9k) = &minus;23k"], answer: 0,
+  fb: "&ldquo;Subtract &minus;14k from &minus;9k&rdquo; means &minus;9k &minus; (&minus;14k) = &minus;9k + 14k = 5k." },
+{ type: "mcq", q: "5. An exponential decay function is modeled by y = a(1 &minus; r)<sup>t</sup>. Equipment valued at $40,000 depreciates at 8% per year. What are the initial value a and the decay factor (1 &minus; r)?",
+  choices: ["a = 40,000 and (1 &minus; r) = 0.92", "a = 36,800 and (1 &minus; r) = 0.92", "a = 40,000 and (1 &minus; r) = 0.08", "a = 40,000 and (1 &minus; r) = 1.08"], answer: 0,
+  fb: "a is the starting value, 40,000. The decay factor is 1 &minus; 0.08 = 0.92 — the 92% of the value that remains each year." },
+{ type: "mcq", q: "6. The population of a small town is 2,500 people. The population decreases by 4% per year. Which equation models the population y of the town after t years?",
+  choices: ["y = 2500(0.96)<sup>t</sup>", "y = 2500 &minus; (0.04)<sup>t</sup>", "y = 2500(1.04)<sup>t</sup>", "y = 2500(0.04)<sup>t</sup>"], answer: 0,
+  fb: "Decreasing by 4% means the decay factor is 1 &minus; 0.04 = 0.96, so y = 2500(0.96)<sup>t</sup>." },
+{ type: "mcq", q: "7. For an exponential function written in the form y = a&middot;b<sup>x</sup> + k, which condition for b indicates that the function represents exponential decay?",
+  choices: ["b &gt; 1", "0 &lt; b &lt; 1", "k &lt; 0", "a &lt; 0"], answer: 1,
+  fb: "Decay happens when the base is between 0 and 1 — the value shrinks each step. A base bigger than 1 is growth." },
+{ type: "mcq", q: "8. What is the equation of the horizontal asymptote for the exponential function y = 5(1/2)<sup>x</sup> &minus; 3?",
+  choices: ["y = &minus;3", "y = 0", "y = 5", "x = &minus;3"], answer: 0,
+  fb: "For y = a&middot;b<sup>x</sup> + k, the horizontal asymptote is y = k. Here k = &minus;3." },
+{ type: "multi", q: "9. For the exponential function y = 3<sup>x</sup> &minus; 1, select all statements that accurately describe its key features.",
+  choices: ["The horizontal asymptote is y = 1.", "The domain is (&minus;&infin;, &infin;).", "The range is (&minus;1, &infin;).", "The y-intercept is (0, 0)."], answer: [1, 2, 3],
+  fb: "The asymptote is y = &minus;1, not y = 1 — so the first statement is wrong. Domain is all real numbers, range is everything above &minus;1, and at x = 0, y = 3<sup>0</sup> &minus; 1 = 0." },
+{ type: "open", q: "10. Find the y-intercept of the exponential function y = (1/4)&middot;2<sup>x</sup>.",
+  accept: ["1/4", "0.25", "(0,1/4)", "(0,0.25)", "y=1/4", "y=0.25", "0,1/4", "0,0.25"],
+  fb: "Set x = 0: y = (1/4)&middot;2<sup>0</sup> = (1/4)&middot;1 = 1/4, so the y-intercept is (0, 1/4)." },
+{ type: "open", q: "11. A laptop purchased for $1,200 depreciates at a rate of 15% each year. Write an exponential decay equation in the form y = a(1 &minus; r)<sup>t</sup> modeling the laptop&rsquo;s value y after t years, and explain what the base value in your equation represents.",
+  accept: ["1200(0.85)^t", "1200(.85)^t", "1200(1-0.15)^t", "1200(1-.15)^t"],
+  fb: "y = 1200(0.85)<sup>t</sup>. The base 0.85 means 85% of the laptop&rsquo;s value remains after each year — 15% is lost." },
+{ type: "mcq", q: "12. Simplify the monomial expression: (2/3)x<sup>2</sup>y &minus; (1/4)x<sup>2</sup>y.",
+  choices: ["(5/12)x<sup>2</sup>y", "5/12", "(&minus;1/12)x<sup>2</sup>y", "(1/12)x<sup>2</sup>y"], answer: 0,
+  fb: "Like terms — subtract the coefficients: 2/3 &minus; 1/4 = 8/12 &minus; 3/12 = 5/12, so (5/12)x<sup>2</sup>y." },
+{ type: "multi", q: "13. Select all functions from the list below that represent exponential growth.",
+  choices: ["y = 4(1.05)<sup>x</sup>", "y = 3(1/5)<sup>x</sup> + 4", "y = (3/5)<sup>x</sup> &minus; 2", "y = 500(0.98)<sup>x</sup>"], answer: [0],
+  fb: "Growth needs a base bigger than 1. Only 1.05 qualifies — the others have bases 1/5, 3/5, and 0.98, all decay." }
+];
+
+var answered = 0, correct = 0, done = {};
+var qwrap = document.getElementById("questions");
+var progress = document.getElementById("progress");
+var barfill = document.getElementById("barfill");
+var scorecard = document.getElementById("scorecard");
+
+function updateProgress() {
+  progress.childNodes[0].nodeValue = answered + " of 13 answered · " + correct + " correct";
+  barfill.style.width = (answered / 13 * 100) + "%";
+  if (answered === 13) {
+    document.getElementById("scoretext").textContent = correct + " / 13";
+    document.getElementById("scoremsg").textContent = correct === 13 ? "Perfect — every one right." : (correct >= 10 ? "Strong work — review the ones you missed above." : "Good start — read the explanations above and try again.");
+    scorecard.classList.add("show");
+    scorecard.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+}
+function markDone(i, isCorrect, fbEl, good) {
+  if (done[i]) return;
+  done[i] = true; answered++;
+  if (isCorrect) correct++;
+  fbEl.innerHTML = (isCorrect ? "<b>Correct.</b> " : "<b>Not quite.</b> ") + good;
+  fbEl.classList.add("show");
+  fbEl.classList.add(isCorrect ? "good" : "bad");
+  updateProgress();
+}
+function render() {
+  qwrap.innerHTML = "";
+  QUESTIONS.forEach(function (q, i) {
+    var card = document.createElement("div");
+    card.className = "card";
+    var h = document.createElement("h2");
+    h.innerHTML = q.q;
+    card.appendChild(h);
+    var fb = document.createElement("div");
+    fb.className = "feedback";
+    if (q.type === "mcq") {
+      q.choices.forEach(function (c, j) {
+        var b = document.createElement("button");
+        b.className = "choice"; b.type = "button"; b.innerHTML = String.fromCharCode(65 + j) + ". " + c;
+        b.addEventListener("click", function () {
+          if (done[i]) return;
+          var btns = card.querySelectorAll("button.choice");
+          btns.forEach(function (x) { x.disabled = true; });
+          if (j === q.answer) { b.classList.add("correct"); } else { b.classList.add("wrong"); btns[q.answer].classList.add("correct"); }
+          markDone(i, j === q.answer, fb, q.fb);
+        });
+        card.appendChild(b);
+      });
+    } else if (q.type === "multi") {
+      var labels = [];
+      q.choices.forEach(function (c, j) {
+        var lab = document.createElement("label");
+        lab.className = "check";
+        var cb = document.createElement("input");
+        cb.type = "checkbox";
+        cb.addEventListener("change", function () { lab.classList.toggle("picked", cb.checked); });
+        lab.appendChild(cb);
+        var sp = document.createElement("span"); sp.innerHTML = c;
+        lab.appendChild(sp);
+        labels.push({ lab: lab, cb: cb });
+        card.appendChild(lab);
+      });
+      var chk = document.createElement("button");
+      chk.className = "btn-small"; chk.type = "button"; chk.textContent = "Check my picks";
+      chk.addEventListener("click", function () {
+        if (done[i]) return;
+        var picked = [];
+        labels.forEach(function (l, j) { if (l.cb.checked) picked.push(j); l.cb.disabled = true; });
+        var ok = picked.length === q.answer.length && q.answer.every(function (a) { return picked.indexOf(a) !== -1; });
+        labels.forEach(function (l, j) {
+          if (q.answer.indexOf(j) !== -1) l.lab.classList.add("correct");
+          else if (l.cb.checked) l.lab.classList.add("wrong");
+        });
+        chk.disabled = true;
+        markDone(i, ok, fb, q.fb);
+      });
+      card.appendChild(chk);
+    } else if (q.type === "open") {
+      var inp = document.createElement("input");
+      inp.className = "answer"; inp.type = "text"; inp.placeholder = "Type your answer here";
+      card.appendChild(inp);
+      var chk2 = document.createElement("button");
+      chk2.className = "btn-small"; chk2.type = "button"; chk2.textContent = "Check my answer";
+      chk2.addEventListener("click", function () {
+        if (done[i]) return;
+        var v = inp.value.trim().toLowerCase().replace(/\s+/g, "");
+        var norm = v.replace(/^y=/, "").replace(/\*/g, "");
+        var ok = q.accept.some(function (a) { return norm === a.replace(/\s+/g, "").replace(/\*/g, ""); });
+        inp.disabled = true; chk2.disabled = true;
+        markDone(i, ok, fb, q.fb);
+      });
+      card.appendChild(chk2);
+    }
+    card.appendChild(fb);
+    qwrap.appendChild(card);
+  });
+}
+function resetPractice() {
+  answered = 0; correct = 0; done = {};
+  scorecard.classList.remove("show");
+  render(); updateProgress();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+// Login gate
+var loginCard = document.getElementById("login-card");
+var quizWrap = document.getElementById("quiz-wrap");
+var errorBox = document.getElementById("login-error");
+var welcome = document.getElementById("welcome");
+function showQuiz(student) {
+  welcome.textContent = "Welcome, " + student.name;
+  loginCard.hidden = true;
+  quizWrap.hidden = false;
+  try { sessionStorage.setItem(KEY, student.email); } catch (e) {}
+}
+function showLogin() {
+  quizWrap.hidden = true;
+  loginCard.hidden = false;
+  try { sessionStorage.removeItem(KEY); } catch (e) {}
+}
+document.getElementById("login-form").addEventListener("submit", function (ev) {
+  ev.preventDefault();
+  var email = document.getElementById("email").value.trim().toLowerCase();
+  var password = document.getElementById("password").value;
+  var match = null;
+  for (var i = 0; i < STUDENTS.length; i++) {
+    if (STUDENTS[i].email.toLowerCase() === email && STUDENTS[i].password === password) { match = STUDENTS[i]; break; }
+  }
+  if (match) { errorBox.style.display = "none"; showQuiz(match); }
+  else { errorBox.style.display = "block"; }
+});
+document.getElementById("logout").addEventListener("click", showLogin);
+try {
+  var saved = sessionStorage.getItem(KEY);
+  if (saved) {
+    for (var j = 0; j < STUDENTS.length; j++) {
+      if (STUDENTS[j].email.toLowerCase() === saved.toLowerCase()) { showQuiz(STUDENTS[j]); break; }
+    }
+  }
+} catch (e) {}
+render(); updateProgress();
+</script>
+</body></html>
