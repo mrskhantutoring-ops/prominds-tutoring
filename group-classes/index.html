@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
   <meta name="theme-color" content="#073c59" />
-  <meta name="description" content="Pro Minds group classes — online group tutoring for high school students struggling with the basics of algebra. Small group, basics first, step by step." />
+  <meta name="description" content="Pro Minds group classes — online group tutoring for students in grades 6–9 struggling with the basics of algebra. Small group, basics first, step by step." />
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -385,6 +385,12 @@
     }
 
     .topic-head { margin: 44px 0 6px; font-family: var(--display); font-weight: 900; color: var(--ink); font-size: clamp(24px, 3vw, 34px); letter-spacing: -.02em; }
+    .timings-list { margin-top: 34px; border-top: 1px solid var(--line); }
+    .timing-row { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 22px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+    .timing-day { font-family: var(--display); font-weight: 900; font-size: 1.4rem; color: var(--ink); line-height: 1.2; }
+    .timing-row p { margin: 0; font-size: 1.05rem; }
+    .timing-row p + p { margin-top: 4px; }
+    @media (max-width: 560px) { .timing-row { grid-template-columns: 110px minmax(0, 1fr); gap: 14px; } .timing-day { font-size: 1.15rem; } }
     .topic-head:first-of-type { margin-top: 8px; }
     .topic-note { margin: 0 0 6px; color: var(--muted); max-width: 720px; }
     .samples-grid { max-width: 860px; margin: 40px auto 0; }
@@ -424,15 +430,16 @@
           <p class="eyebrow">PRO MINDS</p>
         </div>
         <h1>Group Classes</h1>
-        <p class="subhead">For high school students struggling with the basics of algebra. We rebuild the foundations first — fractions, integers, and the basics that algebra assumes you already know — step by step, in a small group.</p>
+        <p class="subhead">For algebra students in grades 6&ndash;9 struggling with the basics. We rebuild the foundations first — fractions, integers, and the basics that algebra assumes you already know — step by step, in a small group.</p>
         <div class="chips" aria-label="Program details">
           <span class="chip">Online</span>
           <span class="chip">2 live classes per week</span>
-          <span class="chip">1.5 hours of instruction each week</span>
+          <span class="chip">90 minutes of instruction each week</span>
           <span class="chip">Small group sessions</span>
         </div>
         <div class="hero-actions">
           <a class="button" href="/contact.html">Contact us &rarr;</a>
+          <a class="text-link" href="#timings">See class timings &darr;</a>
           <a class="text-link" href="/algebra/">Back to Algebra tutoring</a>
         </div>
         <p class="hero-small">Free 15-minute consultation · No price listed here — we talk through fit first, then confirm details on the consultation.</p>
@@ -457,7 +464,7 @@
           </article>
           <article class="how-card">
             <h3>Falling behind in algebra</h3>
-            <p>Your teen is in high school but still shaky on fractions, integers, and the foundations algebra assumes are already known.</p>
+            <p>Your child is in grades 6&ndash;9 but still shaky on fractions, integers, and the foundations algebra assumes are already known.</p>
           </article>
           <article class="how-card">
             <h3>Math anxiety</h3>
@@ -476,7 +483,26 @@
           <div class="session"><div class="session-number">02</div><p><strong>The basics algebra assumes you already know</strong> — rebuilt step by step, not skimmed over</p></div>
           <div class="session"><div class="session-number">03</div><p><strong>Regular progress updates for parents</strong> — so you&rsquo;re never guessing how it&rsquo;s going</p></div>
         </div>
-        <p class="plan-note">Led by Ms. Faryal: B.S. in Computer Science with a Math minor, and 10+ years of tutoring experience. She knows the struggles students face with math and how to turn them around.</p>
+        <p class="plan-note">Led by Ms. Faryal: B.S. in Computer Science with a Math minor, and 11+ years of teaching experience. She knows the struggles students face with math and how to turn them around.</p>
+      </div>
+    </section>
+
+    <section id="timings">
+      <div class="wrap">
+        <h2 class="section-title">Class timings</h2>
+        <p class="section-intro">Two live classes a week, 45 minutes each. Choose the two days that suit your child — groups form around the days families pick.</p>
+        <h3 class="topic-head">Weekdays</h3>
+        <div class="timings-list">
+          <div class="timing-row"><div class="timing-day">Monday</div><div><p>7:00&ndash;7:45 PM</p></div></div>
+          <div class="timing-row"><div class="timing-day">Tuesday</div><div><p>4:00&ndash;4:45 PM</p></div></div>
+          <div class="timing-row"><div class="timing-day">Friday</div><div><p>6:15&ndash;7:00 PM</p></div></div>
+        </div>
+        <h3 class="topic-head">Weekends</h3>
+        <div class="timings-list">
+          <div class="timing-row"><div class="timing-day">Saturday</div><div><p>11:30 AM&ndash;12:15 PM</p><p>5:15&ndash;6:00 PM</p></div></div>
+          <div class="timing-row"><div class="timing-day">Sunday</div><div><p>10:00&ndash;10:45 AM</p><p>4:15&ndash;5:00 PM</p></div></div>
+        </div>
+        <p class="plan-note">All times Central. Text &ldquo;FALL&rdquo; to 312-956-3846 and tell us which two days suit you — we&rsquo;ll place your child in a group.</p>
       </div>
     </section>
 
@@ -486,11 +512,11 @@
         <div class="faq-list">
           <details>
             <summary>How often does the group meet?</summary>
-            <p>2 live online classes per week, 1.5 hours of instruction each week, in small group sessions.</p>
+            <p>2 live online classes per week, 90 minutes of instruction each week, in small group sessions.</p>
           </details>
           <details>
             <summary>Who is this for?</summary>
-            <p>High school students struggling with the basics of algebra — especially fractions, integers, and foundations.</p>
+            <p>Students in grades 6&ndash;9 struggling with the basics of algebra — especially fractions, integers, and foundations.</p>
           </details>
           <details>
             <summary>How do we start?</summary>
