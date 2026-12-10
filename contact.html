@@ -559,10 +559,12 @@
     })();
   </script>
 
-<div id="pm-privacy" role="region" aria-label="Privacy notice" style="position:fixed;left:12px;right:12px;bottom:12px;z-index:100;background:#073c59;color:#fff;border-radius:12px;padding:14px 16px;display:flex;gap:14px;align-items:center;justify-content:space-between;box-shadow:0 12px 30px rgba(0,0,0,.3);font-size:14px;line-height:1.45;font-family:inherit;">
-<p style="margin:0;">Pro Minds counts visits privately: we record only the page visited, how you arrived (e.g. Facebook / Google / direct), approximate city and state, and device type. No names, no IP addresses, and no cookies that identify you.</p>
-<button id="pm-privacy-dismiss" style="flex:0 0 auto;background:#f5b800;color:#0b3249;border:0;border-radius:10px;padding:10px 18px;font-weight:800;cursor:pointer;">Got it</button>
+<div id="pm-privacy" role="region" aria-label="Privacy notice" style="position:fixed;left:12px;right:12px;bottom:12px;z-index:100;background:#fff;color:#222;border-radius:14px;padding:20px 22px 18px;box-shadow:0 12px 30px rgba(0,0,0,.28);font-family:inherit;">
+<button id="pm-privacy-close" aria-label="Close" style="position:absolute;top:8px;right:14px;background:none;border:0;font-size:26px;line-height:1;color:#e11d48;cursor:pointer;">&times;</button>
+<p style="margin:0 0 6px;font-size:19px;font-weight:800;color:#073c59;">We respect your privacy</p>
+<p style="margin:0;font-size:14.5px;line-height:1.5;color:#333;">We count visits privately &mdash; only the page, how you arrived, your approximate city and state, and your device type. No names, no IP addresses, and no cookies that identify you.</p>
+<button id="pm-privacy-dismiss" style="display:block;width:100%;margin-top:14px;background:#f5b800;color:#0b3249;border:0;border-radius:999px;padding:13px;font-size:16px;font-weight:800;cursor:pointer;">Accept</button>
 </div>
-<script>(function(){try{if(localStorage.getItem("prominds-privacy-dismissed")){var e=document.getElementById("pm-privacy");if(e)e.style.display="none";}}catch(err){}var b=document.getElementById("pm-privacy-dismiss");if(b)b.addEventListener("click",function(){try{localStorage.setItem("prominds-privacy-dismissed","1");}catch(err){}var e=document.getElementById("pm-privacy");if(e)e.style.display="none";});})();</script>
+<script>(function(){try{if(localStorage.getItem("prominds-privacy-dismissed")){var e=document.getElementById("pm-privacy");if(e)e.style.display="none";}}catch(err){}function hide(){try{localStorage.setItem("prominds-privacy-dismissed","1");}catch(err){}var e=document.getElementById("pm-privacy");if(e)e.style.display="none";}var b=document.getElementById("pm-privacy-dismiss");if(b)b.addEventListener("click",hide);var x=document.getElementById("pm-privacy-close");if(x)x.addEventListener("click",hide);})();</script>
 </body>
 </html>
